@@ -125,8 +125,7 @@ PORT      STATE   SERVICE         VERSION
 $ cat contact.txt
   github   : github.com/arish-mhrjn
   email    : abc.com
-  linkedin : linkedin.com/in/your-handle
-  pgp      : <your-pgp-fingerprint>   # optional, but looks legit
+  linkedin : search me
 ```
 
 <div align="center">
