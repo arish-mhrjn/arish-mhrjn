@@ -113,9 +113,9 @@ PORT      STATE   SERVICE         VERSION
 
 | Platform | Handle | Status |
 |---|---|---|
-| TryHackMe | `your-username` | grinding |
-| Hack The Box | `your-username` | grinding |
-| PicoCTF | `your-username` | learning |
+| TryHackMe | `dmc` | grinding |
+| Hack The Box | `dmc` | grinding |
+| PicoCTF | `dmc` | grinding |
 
 ---
 
@@ -124,7 +124,7 @@ PORT      STATE   SERVICE         VERSION
 ```bash
 $ cat contact.txt
   github   : github.com/arish-mhrjn
-  email    : your@email.com
+  email    : abc.com
   linkedin : linkedin.com/in/your-handle
   pgp      : <your-pgp-fingerprint>   # optional, but looks legit
 ```
